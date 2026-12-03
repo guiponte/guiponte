@@ -25,19 +25,3 @@ Pen USB que funciona **sem internet**: responde a perguntas de sobrevivência e 
 ### [Claude Skills em Português](https://github.com/guiponte/claude-skills-pt)
 Coleção open-source de **37 skills para o Claude**, escritas em português, organizadas por área: jogos, desenvolvimento de software, design e qualidade, negócio e engenharia. Ensinam métodos de trabalho verificáveis, com aprovação humana para ações sensíveis.
 `IA` `Agentes` `Prompt engineering` `Unity` `Web`
-
-## 🚧 Outros projetos (código privado)
-
-| Projeto | O que é | Tecnologias |
-| --- | --- | --- |
-| **PANIC DELIVERY** | Jogo cooperativo de entregas em 3D para a Steam | Unity 6, C#, Mirror |
-| **DUMP RUNNERS** | Jogo cooperativo de física para PC | Unity |
-| **Tesouros do Império** | Jogo de combinar joias com 100 níveis | Unity, C# |
-| **HouseGuessr** | Jogo web diário de adivinhar o preço de casas | JavaScript |
-| **YouTube Study Assistant** | Extensão Chrome para estudar com vídeos do YouTube | TypeScript, MV3, Vitest |
-| **TikTok Live Race** | Jogo de corrida para transmissões em direto no TikTok | Node.js, TypeScript |
-| **Travel App** | App de viagens para Android | Supabase, mobile |
-| **Content Factory** | Pipeline de vídeos curtos com aprovação humana | TypeScript, TTS, IA |
-| **Bots de automação** | Criação e publicação de vídeos, e-books e conteúdos | Python, APIs de IA |
-
-Código disponível mediante pedido.
