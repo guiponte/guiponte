@@ -41,9 +41,3 @@ Coleção open-source de **37 skills para o Claude**, escritas em português, or
 | **Bots de automação** | Criação e publicação de vídeos, e-books e conteúdos | Python, APIs de IA |
 
 Código disponível mediante pedido.
-
-## 📂 Outros repositórios públicos
-
-- [circuitos-eletricos](https://github.com/guiponte/circuitos-eletricos) — página sobre circuitos elétricos
-- [desenhoai](https://github.com/guiponte/desenhoai) · [ai-games](https://github.com/guiponte/ai-games) — livro de atividades para crianças com IA (React + Gemini)
-- [jogocarros](https://github.com/guiponte/jogocarros) — jogo de carros no browser
