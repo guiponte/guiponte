@@ -18,7 +18,7 @@ Gosto de construir coisas que juntam hardware, software e inteligência artifici
 ## ⭐ Projetos em destaque
 
 ### [Pen de Sobrevivência](https://github.com/guiponte/pen-sobrevivencia)
-Pen USB que funciona **sem internet**: responde a perguntas de sobrevivência e primeiros socorros com um LLM local (Gemma 3 4B via `llama.cpp`) e pesquisa em 137 guias (RAG com SQLite FTS5), tem mapas offline (MapLibre + PMTiles) e mensagens por rádio **LoRa**.
+Pen USB que funciona **sem internet**: responde a perguntas de sobrevivência e primeiros socorros com um LLM local (Gemma 3 4B via `llama.cpp`) e pesquisa em 137 guias (RAG com SQLite FTS5), tem mapas offline (MapLibre + PMTiles) e está a ser preparada para trocar mensagens por rádio **LoRa**.
 **98 % de respostas corretas** numa avaliação automática com 295 perguntas.
 `Python` `llama.cpp` `RAG` `MapLibre` `LoRa`
 
@@ -45,5 +45,5 @@ Código disponível mediante pedido.
 ## 📂 Outros repositórios públicos
 
 - [circuitos-eletricos](https://github.com/guiponte/circuitos-eletricos) — página sobre circuitos elétricos
-- [ai-games](https://github.com/guiponte/ai-games) · [desenhoai](https://github.com/guiponte/desenhoai) — jogos feitos com IA
+- [desenhoai](https://github.com/guiponte/desenhoai) · [ai-games](https://github.com/guiponte/ai-games) — livro de atividades para crianças com IA (React + Gemini)
 - [jogocarros](https://github.com/guiponte/jogocarros) — jogo de carros no browser
