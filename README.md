@@ -23,7 +23,7 @@ Pen USB que funciona **sem internet**: responde a perguntas de sobrevivência e 
 `Python` `llama.cpp` `RAG` `MapLibre` `LoRa`
 
 ### [Claude Skills em Português](https://github.com/guiponte/claude-skills-pt)
-Coleção open-source de **40 skills para o Claude**, escritas em português, organizadas por área: jogos, desenvolvimento de software, design e qualidade, negócio e engenharia. Ensinam métodos de trabalho verificáveis, com aprovação humana para ações sensíveis.
+Coleção open-source de **37 skills para o Claude**, escritas em português, organizadas por área: jogos, desenvolvimento de software, design e qualidade, negócio e engenharia. Ensinam métodos de trabalho verificáveis, com aprovação humana para ações sensíveis.
 `IA` `Agentes` `Prompt engineering` `Unity` `Web`
 
 ## 🚧 Outros projetos (código privado)
